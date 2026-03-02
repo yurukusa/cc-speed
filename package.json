@@ -1,0 +1,25 @@
+{
+  "name": "cc-speed",
+  "version": "1.0.0",
+  "description": "How fast does Claude Code actually work? Tool execution rate (tools/hour), pace tiers, and burst session analysis.",
+  "type": "module",
+  "bin": {
+    "cc-speed": "./cli.mjs"
+  },
+  "scripts": {
+    "start": "node cli.mjs"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "ai",
+    "developer-tools",
+    "analytics",
+    "performance"
+  ],
+  "author": "yurukusa",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
