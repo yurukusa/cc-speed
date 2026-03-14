@@ -215,6 +215,10 @@ async function main() {
     process.stdout.write(`${C.green}${C.bold}Median pace: ${fmt(median)} tools/hr${C.reset}${C.dim} — ${Math.round(median / 60)} tool calls/min.${C.reset}\n`);
   }
   process.stdout.write(`\n`);
+
+  process.stdout.write(`  ${C.dim}Running Claude Code autonomously? Check your safety score:${C.reset}\n`);
+  process.stdout.write(`  ${C.dim}npx cc-health-check${C.reset}\n`);
+  process.stdout.write(`  ${C.dim}Full production kit: https://yurukusa.gumroad.com/l/pkbbl?utm_source=npm&utm_medium=cli&utm_campaign=ops-kit${C.reset}\n\n`);
 }
 
 main().catch(e => { process.stderr.write(e.message + '\n'); process.exit(1); });

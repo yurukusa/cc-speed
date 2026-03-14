@@ -1,6 +1,6 @@
 {
-  "name": "cc-speed",
-  "version": "1.0.0",
+  "name": "@yurukusa/cc-speed",
+  "version": "1.0.1",
   "description": "How fast does Claude Code actually work? Tool execution rate (tools/hour), pace tiers, and burst session analysis.",
   "type": "module",
   "bin": {
