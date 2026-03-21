@@ -48,3 +48,7 @@ Fastest sessions
 ## License
 
 MIT
+
+### Want to optimize how Claude Code uses its tools?
+
+**[Claude Code Ops Kit](https://yurukusa.github.io/cc-ops-kit-landing/?utm_source=github&utm_medium=readme&utm_campaign=cc-speed)** ($19) — 10 production hooks + 5 templates + 3 tools. Built from 160+ hours of autonomous operation.
